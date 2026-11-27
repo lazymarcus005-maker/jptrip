@@ -11,3 +11,5 @@ Responsive trip dashboard for **4–13 December 2026**.
 
 Live URL (after GitHub Pages is enabled):  
 https://lazymarcus005-maker.github.io/jptrip/
+
+Deployment trigger: GitHub Pages enabled.
